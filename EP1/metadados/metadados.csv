@@ -1,0 +1,30 @@
+arquivo,caminho,classe,objeto,local,periodo,iluminacao,repeticao,fundo_categoria,fundo_descricao,linhas,colunas,bytes
+caneca_obj01_interno_dia_r1.jpg,dados/CANECA/caneca_obj01_interno_dia_r1.jpg,caneca,1,interno,dia,interno_dia,1,madeira,"movel de madeira clara, parede branca",1600,1200,99691
+caneca_obj01_interno_dia_r2.jpg,dados/CANECA/caneca_obj01_interno_dia_r2.jpg,caneca,1,interno,dia,interno_dia,2,pedra,bancada de marmore bege,1600,1200,143809
+caneca_obj01_interno_noite_r1.jpg,dados/CANECA/caneca_obj01_interno_noite_r1.jpg,caneca,1,interno,noite,interno_noite,1,tecido,"jogo americano trancado, fundo escuro",1600,1200,138309
+caneca_obj01_interno_noite_r2.jpg,dados/CANECA/caneca_obj01_interno_noite_r2.jpg,caneca,1,interno,noite,interno_noite,2,madeira,"piso laminado, porta de madeira",1600,1200,72321
+caneca_obj01_interno_noite_r3.jpg,dados/CANECA/caneca_obj01_interno_noite_r3.jpg,caneca,1,interno,noite,interno_noite,3,madeira,"piso laminado, parede e rodape claros",1600,1200,65206
+chave_obj01_externo_dia_r1.jpg,dados/CHAVE/chave_obj01_externo_dia_r1.jpg,chave,1,externo,dia,externo_dia,1,pedra,granito,4032,3024,4637254
+chave_obj01_externo_dia_r2.jpg,dados/CHAVE/chave_obj01_externo_dia_r2.jpg,chave,1,externo,dia,externo_dia,2,madeira,madeira escura rajada,4032,3024,6037908
+chave_obj01_externo_dia_r3.jpg,dados/CHAVE/chave_obj01_externo_dia_r3.jpg,chave,1,externo,dia,externo_dia,3,pedra,piso cinza salpicado,4032,3024,3360814
+chave_obj01_interno_dia_r1.jpg,dados/CHAVE/chave_obj01_interno_dia_r1.jpg,chave,1,interno,dia,interno_dia,1,liso,superficie cinza lisa (bacia),4032,3024,4055836
+chave_obj01_interno_dia_r2.jpg,dados/CHAVE/chave_obj01_interno_dia_r2.jpg,chave,1,interno,dia,interno_dia,2,tecido,tecido bege (linho),4032,3024,6401602
+chave_obj01_interno_dia_r3.jpg,dados/CHAVE/chave_obj01_interno_dia_r3.jpg,chave,1,interno,dia,interno_dia,3,madeira,mesa de madeira envernizada,4032,3024,3227737
+chave_obj01_interno_noite_r1.jpg,dados/CHAVE/chave_obj01_interno_noite_r1.jpg,chave,1,interno,noite,interno_noite,1,liso,superficie branca lisa,4032,3024,2395149
+chave_obj01_interno_noite_r2.jpg,dados/CHAVE/chave_obj01_interno_noite_r2.jpg,chave,1,interno,noite,interno_noite,2,couro,couro preto texturizado,2936,2321,1889059
+chave_obj01_interno_noite_r3.jpg,dados/CHAVE/chave_obj01_interno_noite_r3.jpg,chave,1,interno,noite,interno_noite,3,madeira,laminado de madeira cinza,4032,3024,4618033
+relogio_obj01_externo_dia_r1.jpg,dados/RELOGIO/relogio_obj01_externo_dia_r1.jpg,relogio,1,externo,dia,externo_dia,1,madeira,madeira clara,3785,987,1219427
+relogio_obj01_externo_dia_r2.jpg,dados/RELOGIO/relogio_obj01_externo_dia_r2.jpg,relogio,1,externo,dia,externo_dia,2,pedra,piso cinza salpicado,4032,1064,978020
+relogio_obj01_externo_dia_r3.jpg,dados/RELOGIO/relogio_obj01_externo_dia_r3.jpg,relogio,1,externo,dia,externo_dia,3,pedra,granito,4032,987,1256301
+relogio_obj01_externo_noite_r1.jpg,dados/RELOGIO/relogio_obj01_externo_noite_r1.jpg,relogio,1,externo,noite,externo_noite,1,pedra,piso escuro (asfalto),4032,949,729441
+relogio_obj01_externo_noite_r2.jpg,dados/RELOGIO/relogio_obj01_externo_noite_r2.jpg,relogio,1,externo,noite,externo_noite,2,liso,superficie marrom/cinza lisa,4032,1022,482944
+relogio_obj01_externo_noite_r3.jpg,dados/RELOGIO/relogio_obj01_externo_noite_r3.jpg,relogio,1,externo,noite,externo_noite,3,pedra,granito,4032,1034,552513
+relogio_obj01_interno_dia_r1.jpg,dados/RELOGIO/relogio_obj01_interno_dia_r1.jpg,relogio,1,interno,dia,interno_dia,1,tecido,tecido turquesa,4032,991,1405826
+relogio_obj01_interno_dia_r2.jpg,dados/RELOGIO/relogio_obj01_interno_dia_r2.jpg,relogio,1,interno,dia,interno_dia,2,tecido,tecido bege (linho),4032,985,1488960
+relogio_obj01_interno_dia_r3.jpg,dados/RELOGIO/relogio_obj01_interno_dia_r3.jpg,relogio,1,interno,dia,interno_dia,3,madeira,madeira marrom,4032,1068,1073128
+relogio_obj01_interno_noite_r1.jpg,dados/RELOGIO/relogio_obj01_interno_noite_r1.jpg,relogio,1,interno,noite,interno_noite,1,tecido,tecido turquesa,4032,864,751073
+relogio_obj01_interno_noite_r2.jpg,dados/RELOGIO/relogio_obj01_interno_noite_r2.jpg,relogio,1,interno,noite,interno_noite,2,liso,superficie cinza lisa,3409,874,609686
+relogio_obj01_interno_noite_r3.jpg,dados/RELOGIO/relogio_obj01_interno_noite_r3.jpg,relogio,1,interno,noite,interno_noite,3,madeira,madeira marrom,4032,986,829440
+tenis_obj01_interno_noite_r1.jpg,dados/TENIS/tenis_obj01_interno_noite_r1.jpg,tenis,1,interno,noite,interno_noite,1,madeira,"piso de madeira, fundo preto",1600,1200,113748
+tenis_obj01_interno_noite_r2.jpg,dados/TENIS/tenis_obj01_interno_noite_r2.jpg,tenis,1,interno,noite,interno_noite,2,madeira,"piso claro, armario de madeira",1600,1200,98173
+tenis_obj01_interno_noite_r3.jpg,dados/TENIS/tenis_obj01_interno_noite_r3.jpg,tenis,1,interno,noite,interno_noite,3,madeira,"prateleira de madeira, parede branca",1600,1200,116524
