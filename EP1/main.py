@@ -42,6 +42,18 @@ FUNDOS = {
     "tenis_obj01_interno_noite_r1.jpg": ("madeira", "piso de madeira, fundo preto"),
     "tenis_obj01_interno_noite_r2.jpg": ("madeira", "piso claro, armario de madeira"),
     "tenis_obj01_interno_noite_r3.jpg": ("madeira", "prateleira de madeira, parede branca"),
+    "caneca_obj01_interno_dia_r3.jpg": ("tecido", "toalha lilas, parede clara"),
+    "caneca_obj01_externo_dia_r1.jpg": ("trancado", "mesa de fibra trancada, paisagem ao fundo"),
+    "caneca_obj01_externo_dia_r2.jpg": ("trancado", "mesa de fibra trancada, paisagem ao fundo"),
+    "caneca_obj01_externo_noite_r1.jpg": ("pedra", "piso de bloquete com musgo, muro"),
+    "caneca_obj01_externo_noite_r2.jpg": ("pedra", "piso de bloquete, parede de azulejo branco"),
+    "escova_obj01_interno_dia_r1.jpg": ("tecido", "tecido turquesa"),
+    "escova_obj01_interno_dia_r2.jpg": ("madeira", "madeira marrom"),
+    "escova_obj01_interno_dia_r3.jpg": ("pedra", "bancada de marmore bege"),
+    "tenis_obj01_interno_dia_r1.jpg": ("tecido", "tapete cinza listrado, painel ripado de madeira"),
+    "tenis_obj01_externo_dia_r1.jpg": ("ceramica", "piso ceramico bege, parede de azulejo"),
+    "tenis_obj01_externo_dia_r2.jpg": ("pedra", "piso de bloquete, parede de azulejo branco"),
+    "tenis_obj01_externo_noite_r1.jpg": ("trancado", "mesa de fibra trancada, varanda com luzes da cidade"),
 }
 
 CAMPOS = ["arquivo", "caminho", "classe", "objeto", "local", "periodo", "iluminacao",
