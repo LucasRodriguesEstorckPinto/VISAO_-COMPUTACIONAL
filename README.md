@@ -1,6 +1,6 @@
-# Visão Computacional — Exercícios Programa (EPs)
+# Visão Computacional — Exercícios Programados (EPs)
 
-Repositório com os Exercícios Programa da disciplina de **Visão Computacional**
+Repositório com os Exercícios Programados da disciplina de **Visão Computacional**
 (Profa. Silvia Dias — IPRJ/UERJ).
 
 | EP | Tema | Conteúdo |
